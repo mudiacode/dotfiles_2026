@@ -1,0 +1,43 @@
+@import "colors.css";
+* {
+    font-family: Jetbrains Mono Nerd Font;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+window#waybar {
+    background-color: @background;
+    opacity: 0.8;
+    border: 2px solid rgba(52, 52, 52, 0.67);
+    border-radius: 13px;
+}
+
+
+#workspaces{
+  margin-left: 10px;
+}
+
+#workspaces button {
+    padding: 0 5px;
+    background-color: transparent;
+    color: @primary;
+}
+
+#workspaces button.active{
+  color: @primary;
+}
+
+#workspaces button.urgent {
+    color: @error;
+}
+
+#pulseaudio,
+#clock,
+#network,
+#tray
+{
+    color: @primary;
+    padding: 10px;
+    margin-right: 10px;
+}
+

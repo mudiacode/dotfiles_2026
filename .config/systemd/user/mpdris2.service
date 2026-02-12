@@ -1,0 +1,10 @@
+[Unit]
+Description=MPD MPRIS bridge
+
+[Service]
+ExecStart=/usr/bin/mpDris2
+Restart=on-failure
+
+[Install]
+WantedBy=default.target
+

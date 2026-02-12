@@ -1,0 +1,152 @@
+[    0.0289] Couldn't find translation for system language en-GB, using en-US instead
+[    0.0296] Loaded translation file for language en-US
+[    0.0315] PCSX2 v2.6.2
+[    0.0315] Savestate version: 0x9a550000
+[    0.0315] 
+[    0.0315] 
+[    0.0315] Host Machine Init:
+[    0.0324]   Operating System = Arch Linux rolling
+[    0.0324]   Available RAM    = 8755 MB (8.55 GB)
+[    0.0324]   Physical RAM     = 15921 MB (15.55 GB)
+[    0.0324] 
+[    0.0324]   Processor        = Intel Core i7-9700K
+[    0.0324]   Core Count       = 8 cores
+[    0.0324]   Thread Count     = 8 threads
+[    0.0324]   Cluster Count    = 1 clusters
+[    0.0324] CPU Extensions Detected:
+[    0.0324]   AVX AVX2
+[    0.0324] 
+[    0.0368] SDLInputSource: Using Controller DB from resources.
+[    0.2280] SDLInputSource: 722 gamepad mappings are loaded.
+[    0.2937] Scanning /mnt/Games/emulation/roms/ps2 (recursively)
+[    0.2952] Loading BIOS...
+[    0.2955] BIOS Found: USA     v01.20(02/09/2000)  Console 20000902-234318
+[    0.2962] BIOS rom1 module not found, skipping...
+[    0.2962] BIOS rom2 module not found, skipping...
+[    0.2962] Opening CDVD...
+[    0.2964] isoFile open ok: /mnt/Games/emulation/roms/ps2/Drakengard (USA).iso
+[    0.2964]   Image type  = DVD
+[    0.2964]  * CDVD Disk Open: DVD, Single layer or unknown:
+[    0.2964]  * * Track 1: Data (Mode 1) (2149248 sectors)
+[    0.2986] GameDB: Has not been initialized yet, initializing...
+[    0.3241] GameDB: 12838 games on record (loaded in 25.52ms)
+[    0.3242] Disc changed to Drakengard (USA).iso.
+[    0.3242]   Name: Drakengard
+[    0.3242]   Serial: SLUS-20732
+[    0.3242]   Version: 1.00
+[    0.3242]   CRC: 9679D44C
+[    0.3242] Applying settings...
+[    0.3274] Reopening memory cards...
+[    0.3275] McdSlot 0 [File]: Mcd001.ps2 [8 MB, UNFORMATTED]
+[    0.3275] McdSlot 1 [File]: Mcd002.ps2 [8 MB, UNFORMATTED]
+[    0.3275] HLE Host: Set 'host:' root path to: /mnt/Games/emulation/roms/ps2
+[    0.3275] 
+[    0.3276] EE/iR5900 Recompiler Reset
+[    0.4402] Opening GS...
+[    0.4974] Using Vulkan GPU 'NVIDIA GeForce RTX 3070' for automatic renderer check.
+[    0.4975] Allowing Vulkan as default renderer.
+[    0.4984] Surface refresh rate: 59.95 hz
+[    0.5749] No GPU requested, using first (NVIDIA GeForce RTX 3070)
+[    0.6937] VK_EXT_provoking_vertex is supported
+[    0.6937] VK_EXT_memory_budget is supported
+[    0.6937] VK_EXT_calibrated_timestamps is supported
+[    0.6937] VK_EXT_rasterization_order_attachment_access is NOT supported
+[    0.6937] VK_KHR_swapchain_maintenance1 is supported
+[    0.6937] VK_EXT_full_screen_exclusive is NOT supported
+[    0.6937] VK_KHR_driver_properties is supported
+[    0.6937] VK_EXT_attachment_feedback_loop_layout is supported
+[    0.6953] Read 148 entries from '/home/mudia/.config/PCSX2/cache/vulkan_shaders.idx'
+[    0.7680] Vulkan Graphics Driver Info:
+[    0.7680] Driver 590.192.64
+[    0.7680] Vulkan 1.4.325
+[    0.7680] Conformance Version 1.4.3.0
+[    0.7680] 590.48.01
+[    0.7680] NVIDIA
+[    0.7680] NVIDIA GeForce RTX 3070
+[    0.7720] Opening SPU2...
+[    0.7723] Creating Cubeb audio stream, sample rate = 48000, expansion = Disabled, buffer = 50, latency = 20, stretching enabled, driver = , device = 
+[    0.7757] Minimum latency is above requested latency: 1200 vs 960, adjusting to compensate.
+[    0.7763] Initializing Pad...
+[    0.7763] Initializing SIO2...
+[    0.7763] Initializing SIO0...
+[    0.7763] Opening DEV9...
+[    0.7777] Opening USB...
+[    0.7777] Opening FW...
+[    0.7809] VM subsystems initialized in 487.09 ms
+[    0.8031] SDLInputSource: Gamepad 1 inserted
+[    0.8050] SDLInputSource: Opened gamepad 1 (instance id 1, player id 0): DualSense Wireless Controller
+[    0.8051] SDLInputSource: Gamepad 0 has 6 axes and 13 buttons
+[    0.8051] SDLInputSource: Rumble is supported on 'DualSense Wireless Controller' via gamepad
+[    0.8051] OSD [controller_connected_SDL-0]: Controller SDL-0 connected.
+[    0.9541] ELF Loading: , Game CRC = 00000000, EntryPoint = 0xFFFFFFFF
+[    1.6817] UpdateVSyncRate: Mode Changed to DVD NTSC.
+[    1.7006] Possible old value used in COP2 code. If the game is broken, please report to https://github.com/pcsx2/pcsx2.
+[    1.7006] 2662e8  D8E80000 lqc2	vf08, 0x   0(a3)
+[    1.7006] 2662ec  D8C40000 lqc2	vf04, 0x   0(a2)
+[    1.7006] 2662f0  D8C50010 lqc2	vf05, 0x  10(a2)
+[    1.7006] 2662f4  D8C60020 lqc2	vf06, 0x  20(a2)
+[    1.7006] 2662f8  D8C70030 lqc2	vf07, 0x  30(a2)
+[    1.7006] 2662fc  D8890000 lqc2	vf09, 0x   0(a0)
+[    1.7006] 266300  D8AA0000 lqc2	vf10, 0x   0(a1)
+[    1.7006] 266304  D88B0000 lqc2	vf11, 0x   0(a0)
+[    1.7006] 266308  D8AC0000 lqc2	vf12, 0x   0(a1)
+[    1.7006] 26630c  4BE821BC vmulax.xyzw ACC,vf04,vf08x
+[    1.7006] 266310  4BE828BD vmadday.xyzw ACC,vf05,vf08y
+[    1.7006] 266314  4BE830BE vmaddaz.xyzw ACC,vf06,vf08z
+[    1.7006] 266318  4BE83A0B vmaddw.xyzw vf08, vf07, vf08w
+[    1.7006] 26631c  4BC84ADB vmulw.xyz vf11,vf09,vf08w
+[    1.7006] 266320  4BC8531B vmulw.xyz vf12,vf10,vf08w
+[    1.7006] 266324  4A0002FF vnop
+[    1.7006] 266328  4A0002FF vnop
+[    1.7006] 26632c  48C08000 ctc2	zero, Status
+[    1.7006] 266330  4BAB42EC vsub.xyw vf11, vf08, vf11
+[    1.7006] 266334 *4BA8632C vsub.xyw vf12, vf12, vf08
+[    1.7006] 266338  4A2B4B3C vmove.w, vf11, vf09
+[    1.7006] 26633c  4A2C533C vmove.w, vf12, vf10
+[    1.7006] 266340  4A0002FF vnop
+[    1.7006] 266344  20E70010 addi	a3, a3, 0x0010
+[    1.7006] 266348  D8E80000 lqc2	vf08, 0x   0(a3)
+[    1.7006] 26634c  2108FFFF addi	t0, t0, 0xFFFF
+[    1.7006] 266350 =48428000 cfc2	v0, Status
+[    1.7006] 266354  304200C0 andi	v0,v0, 0x00C0
+[    1.7006] 266358  10400004 beq	v0, zero, ->$0x0026636C
+[    1.7006] 26635c  00000000 nop
+[    1.7007] Possible old value used in COP2 code. If the game is broken, please report to https://github.com/pcsx2/pcsx2.
+[    1.7007] 26630c  4BE821BC vmulax.xyzw ACC,vf04,vf08x
+[    1.7007] 266310  4BE828BD vmadday.xyzw ACC,vf05,vf08y
+[    1.7007] 266314  4BE830BE vmaddaz.xyzw ACC,vf06,vf08z
+[    1.7007] 266318  4BE83A0B vmaddw.xyzw vf08, vf07, vf08w
+[    1.7007] 26631c  4BC84ADB vmulw.xyz vf11,vf09,vf08w
+[    1.7007] 266320  4BC8531B vmulw.xyz vf12,vf10,vf08w
+[    1.7007] 266324  4A0002FF vnop
+[    1.7007] 266328  4A0002FF vnop
+[    1.7007] 26632c  48C08000 ctc2	zero, Status
+[    1.7007] 266330  4BAB42EC vsub.xyw vf11, vf08, vf11
+[    1.7007] 266334 *4BA8632C vsub.xyw vf12, vf12, vf08
+[    1.7007] 266338  4A2B4B3C vmove.w, vf11, vf09
+[    1.7007] 26633c  4A2C533C vmove.w, vf12, vf10
+[    1.7007] 266340  4A0002FF vnop
+[    1.7007] 266344  20E70010 addi	a3, a3, 0x0010
+[    1.7007] 266348  D8E80000 lqc2	vf08, 0x   0(a3)
+[    1.7007] 26634c  2108FFFF addi	t0, t0, 0xFFFF
+[    1.7007] 266350 =48428000 cfc2	v0, Status
+[    1.7007] 266354  304200C0 andi	v0,v0, 0x00C0
+[    1.7007] 266358  10400004 beq	v0, zero, ->$0x0026636C
+[    1.7007] 26635c  00000000 nop
+[    1.8649] (VMManager) Pausing...
+[    1.8700] Surface refresh rate: 59.95 hz
+[    8.7135] Surface refresh rate: 59.95 hz
+[    8.7452] (VMManager) Resuming...
+[    8.7954] Pad: DS2 Config Finished - P1/S1 - AL: Off - AB: Usable - VS: Disabled - VL: Disabled - RB: D (0x00000000)
+[   10.4830] BIOS Found: USA     v01.20(02/09/2000)  Console 20000902-234318
+[   10.4970] (VMManager) Pausing...
+[   24.6830] Applying settings...
+[   29.0369] Applying settings...
+[   31.2129] Surface refresh rate: 59.95 hz
+[   31.2827] Surface refresh rate: 59.95 hz
+[   31.3135] MTVU speedhack is enabled, saved states may not be stable
+[   31.3242]   Saving SPU2
+[   31.3374]   Saving GS
+[   31.3753] Add 3 seconds play time to SLUS-20732 -> now 84
+[   31.4902] Skipping updating pipeline cache '/home/mudia/.config/PCSX2/cache/vulkan_pipelines.bin' due to no changes.
+[   31.6411] Releasing host memory for virtual systems...

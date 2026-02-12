@@ -1,0 +1,155 @@
+2026-02-11T00:38:22 update: added Mylo Xyloto [2011]/05 - Us Against the World.flac
+2026-02-11T00:38:22 update: added Mylo Xyloto [2011]/11 - Up in Flames.flac
+2026-02-11T00:38:22 update: added Mylo Xyloto [2011]/02 - Hurts Like Heaven.flac
+2026-02-11T00:38:22 update: added Mylo Xyloto [2011]/07 - Every Teardrop Is a Waterfall.flac
+2026-02-11T00:38:22 update: added Mylo Xyloto [2011]/12 - A Hopeful Transmission.flac
+2026-02-11T00:38:22 update: added Mylo Xyloto [2011]/01 - Mylo Xyloto.flac
+2026-02-11T00:38:22 update: added Mylo Xyloto [2011]/14 - Up With the Birds.flac
+2026-02-11T00:38:22 update: added Mylo Xyloto [2011]/03 - Paradise.flac
+2026-02-11T00:38:22 update: added Mylo Xyloto [2011]/04 - Charlie Brown.flac
+2026-02-11T00:38:22 update: added Mylo Xyloto [2011]/08 - Major Minus.flac
+2026-02-11T00:38:22 update: added Mylo Xyloto [2011]/10 - Princess of China.flac
+2026-02-11T00:38:22 update: added Mylo Xyloto [2011]/06 - M.M.I.X.flac
+2026-02-11T00:38:22 update: added Mylo Xyloto [2011]/13 - Don’t Let It Break Your Heart.flac
+2026-02-11T00:38:23 update: added Mylo Xyloto [2011]/09 - U.F.O.flac
+2026-02-11T00:38:23 update: added 2000 Parachutes/104 Sparks.flac
+2026-02-11T00:38:23 update: added 2000 Parachutes/110 Everything's Not Lost.flac
+2026-02-11T00:38:23 update: added 2000 Parachutes/102 Shiver.flac
+2026-02-11T00:38:23 update: added 2000 Parachutes/101 Don't Panic.flac
+2026-02-11T00:38:23 update: added 2000 Parachutes/103 Spies.flac
+2026-02-11T00:38:23 update: added 2000 Parachutes/107 Parachutes.flac
+2026-02-11T00:38:23 update: added 2000 Parachutes/105 Yellow.flac
+2026-02-11T00:38:23 update: added 2000 Parachutes/106 Trouble.flac
+2026-02-11T00:38:23 update: added 2000 Parachutes/109 We Never Change.flac
+2026-02-11T00:38:23 update: added 2000 Parachutes/108 High Speed.flac
+2026-02-11T22:42:16 exception: Failed to commit /home/mudia/.local/state/mpd/state: File exists
+2026-02-11T22:45:25 alsa_mixer: snd_mixer_handle_events() failed: No such device
+2026-02-11T22:45:25 output: Failed to play on "My ALSA Device" (alsa): snd_pcm_writei() failed: No such device
+2026-02-11T22:45:25 exception: Failed to open audio output
+2026-02-11T22:46:13 mixer: Failed to read mixer for "My ALSA Device": snd_mixer_handle_events() failed: No such device
+ALSA lib confmisc.c:855:(parse_card) [error.core] cannot find card '0'
+ALSA lib conf.c:5207:(_snd_config_evaluate) [error.core] function snd_func_card_inum returned error: No such file or directory
+ALSA lib confmisc.c:422:(snd_func_concat) [error.core] error evaluating strings
+ALSA lib conf.c:5207:(_snd_config_evaluate) [error.core] function snd_func_concat returned error: No such file or directory
+ALSA lib confmisc.c:1342:(snd_func_refer) [error.core] error evaluating name
+ALSA lib conf.c:5207:(_snd_config_evaluate) [error.core] function snd_func_refer returned error: No such file or directory
+ALSA lib conf.c:5730:(snd_config_expand) [error.core] Evaluate error: No such file or directory
+ALSA lib pcm.c:2722:(snd_pcm_open_noupdate) [error.pcm] Unknown PCM default
+2026-02-11T22:46:27 exception: Failed to open "My ALSA Device" (alsa); Failed to open ALSA device "default": No such file or directory
+2026-02-11T22:46:27 exception: Failed to open "My ALSA Device" (alsa); Failed to open ALSA device "default": No such file or directory
+ALSA lib confmisc.c:855:(parse_card) [error.core] cannot find card '0'
+ALSA lib conf.c:5207:(_snd_config_evaluate) [error.core] function snd_func_card_inum returned error: No such file or directory
+ALSA lib confmisc.c:422:(snd_func_concat) [error.core] error evaluating strings
+ALSA lib conf.c:5207:(_snd_config_evaluate) [error.core] function snd_func_concat returned error: No such file or directory
+ALSA lib confmisc.c:1342:(snd_func_refer) [error.core] error evaluating name
+ALSA lib conf.c:5207:(_snd_config_evaluate) [error.core] function snd_func_refer returned error: No such file or directory
+ALSA lib conf.c:5730:(snd_config_expand) [error.core] Evaluate error: No such file or directory
+ALSA lib pcm.c:2722:(snd_pcm_open_noupdate) [error.pcm] Unknown PCM default
+2026-02-11T22:46:27 exception: Failed to open "My ALSA Device" (alsa); Failed to open ALSA device "default": No such file or directory
+2026-02-11T22:46:27 exception: Failed to open "My ALSA Device" (alsa); Failed to open ALSA device "default": No such file or directory
+ALSA lib confmisc.c:855:(parse_card) [error.core] cannot find card '0'
+ALSA lib conf.c:5207:(_snd_config_evaluate) [error.core] function snd_func_card_inum returned error: No such file or directory
+ALSA lib confmisc.c:422:(snd_func_concat) [error.core] error evaluating strings
+ALSA lib conf.c:5207:(_snd_config_evaluate) [error.core] function snd_func_concat returned error: No such file or directory
+ALSA lib confmisc.c:1342:(snd_func_refer) [error.core] error evaluating name
+ALSA lib conf.c:5207:(_snd_config_evaluate) [error.core] function snd_func_refer returned error: No such file or directory
+ALSA lib conf.c:5730:(snd_config_expand) [error.core] Evaluate error: No such file or directory
+ALSA lib pcm.c:2722:(snd_pcm_open_noupdate) [error.pcm] Unknown PCM default
+2026-02-11T22:46:32 exception: Failed to open "My ALSA Device" (alsa); Failed to open ALSA device "default": No such file or directory
+2026-02-11T22:46:32 exception: Failed to open "My ALSA Device" (alsa); Failed to open ALSA device "default": No such file or directory
+ALSA lib confmisc.c:855:(parse_card) [error.core] cannot find card '0'
+ALSA lib conf.c:5207:(_snd_config_evaluate) [error.core] function snd_func_card_inum returned error: No such file or directory
+ALSA lib confmisc.c:422:(snd_func_concat) [error.core] error evaluating strings
+ALSA lib conf.c:5207:(_snd_config_evaluate) [error.core] function snd_func_concat returned error: No such file or directory
+ALSA lib confmisc.c:1342:(snd_func_refer) [error.core] error evaluating name
+ALSA lib conf.c:5207:(_snd_config_evaluate) [error.core] function snd_func_refer returned error: No such file or directory
+ALSA lib conf.c:5730:(snd_config_expand) [error.core] Evaluate error: No such file or directory
+ALSA lib pcm.c:2722:(snd_pcm_open_noupdate) [error.pcm] Unknown PCM default
+2026-02-11T22:46:40 exception: Failed to open "My ALSA Device" (alsa); Failed to open ALSA device "default": No such file or directory
+2026-02-11T22:46:40 exception: Failed to open "My ALSA Device" (alsa); Failed to open ALSA device "default": No such file or directory
+ALSA lib confmisc.c:855:(parse_card) [error.core] cannot find card '0'
+ALSA lib conf.c:5207:(_snd_config_evaluate) [error.core] function snd_func_card_inum returned error: No such file or directory
+ALSA lib confmisc.c:422:(snd_func_concat) [error.core] error evaluating strings
+ALSA lib conf.c:5207:(_snd_config_evaluate) [error.core] function snd_func_concat returned error: No such file or directory
+ALSA lib confmisc.c:1342:(snd_func_refer) [error.core] error evaluating name
+ALSA lib conf.c:5207:(_snd_config_evaluate) [error.core] function snd_func_refer returned error: No such file or directory
+ALSA lib conf.c:5730:(snd_config_expand) [error.core] Evaluate error: No such file or directory
+ALSA lib pcm.c:2722:(snd_pcm_open_noupdate) [error.pcm] Unknown PCM default
+2026-02-11T22:46:58 exception: Failed to open "My ALSA Device" (alsa); Failed to open ALSA device "default": No such file or directory
+2026-02-11T22:46:58 exception: Failed to open "My ALSA Device" (alsa); Failed to open ALSA device "default": No such file or directory
+ALSA lib confmisc.c:855:(parse_card) [error.core] cannot find card '0'
+ALSA lib conf.c:5207:(_snd_config_evaluate) [error.core] function snd_func_card_inum returned error: No such file or directory
+ALSA lib confmisc.c:422:(snd_func_concat) [error.core] error evaluating strings
+ALSA lib conf.c:5207:(_snd_config_evaluate) [error.core] function snd_func_concat returned error: No such file or directory
+ALSA lib confmisc.c:1342:(snd_func_refer) [error.core] error evaluating name
+ALSA lib conf.c:5207:(_snd_config_evaluate) [error.core] function snd_func_refer returned error: No such file or directory
+ALSA lib conf.c:5730:(snd_config_expand) [error.core] Evaluate error: No such file or directory
+ALSA lib pcm.c:2722:(snd_pcm_open_noupdate) [error.pcm] Unknown PCM default
+2026-02-11T22:46:59 exception: Failed to open "My ALSA Device" (alsa); Failed to open ALSA device "default": No such file or directory
+2026-02-11T22:46:59 exception: Failed to open "My ALSA Device" (alsa); Failed to open ALSA device "default": No such file or directory
+ALSA lib confmisc.c:855:(parse_card) [error.core] cannot find card '0'
+ALSA lib conf.c:5207:(_snd_config_evaluate) [error.core] function snd_func_card_inum returned error: No such file or directory
+ALSA lib confmisc.c:422:(snd_func_concat) [error.core] error evaluating strings
+ALSA lib conf.c:5207:(_snd_config_evaluate) [error.core] function snd_func_concat returned error: No such file or directory
+ALSA lib confmisc.c:1342:(snd_func_refer) [error.core] error evaluating name
+ALSA lib conf.c:5207:(_snd_config_evaluate) [error.core] function snd_func_refer returned error: No such file or directory
+ALSA lib conf.c:5730:(snd_config_expand) [error.core] Evaluate error: No such file or directory
+ALSA lib pcm.c:2722:(snd_pcm_open_noupdate) [error.pcm] Unknown PCM default
+2026-02-11T22:47:24 exception: Failed to open "My ALSA Device" (alsa); Failed to open ALSA device "default": No such file or directory
+2026-02-11T22:47:24 exception: Failed to open "My ALSA Device" (alsa); Failed to open ALSA device "default": No such file or directory
+ALSA lib confmisc.c:855:(parse_card) [error.core] cannot find card '0'
+ALSA lib conf.c:5207:(_snd_config_evaluate) [error.core] function snd_func_card_inum returned error: No such file or directory
+ALSA lib confmisc.c:422:(snd_func_concat) [error.core] error evaluating strings
+ALSA lib conf.c:5207:(_snd_config_evaluate) [error.core] function snd_func_concat returned error: No such file or directory
+ALSA lib confmisc.c:1342:(snd_func_refer) [error.core] error evaluating name
+ALSA lib conf.c:5207:(_snd_config_evaluate) [error.core] function snd_func_refer returned error: No such file or directory
+ALSA lib conf.c:5730:(snd_config_expand) [error.core] Evaluate error: No such file or directory
+ALSA lib pcm.c:2722:(snd_pcm_open_noupdate) [error.pcm] Unknown PCM default
+2026-02-11T22:47:25 exception: Failed to open "My ALSA Device" (alsa); Failed to open ALSA device "default": No such file or directory
+2026-02-11T22:47:25 exception: Failed to open "My ALSA Device" (alsa); Failed to open ALSA device "default": No such file or directory
+ALSA lib confmisc.c:855:(parse_card) [error.core] cannot find card '0'
+ALSA lib conf.c:5207:(_snd_config_evaluate) [error.core] function snd_func_card_inum returned error: No such file or directory
+ALSA lib confmisc.c:422:(snd_func_concat) [error.core] error evaluating strings
+ALSA lib conf.c:5207:(_snd_config_evaluate) [error.core] function snd_func_concat returned error: No such file or directory
+ALSA lib confmisc.c:1342:(snd_func_refer) [error.core] error evaluating name
+ALSA lib conf.c:5207:(_snd_config_evaluate) [error.core] function snd_func_refer returned error: No such file or directory
+ALSA lib conf.c:5730:(snd_config_expand) [error.core] Evaluate error: No such file or directory
+ALSA lib pcm.c:2722:(snd_pcm_open_noupdate) [error.pcm] Unknown PCM default
+2026-02-11T22:47:25 exception: Failed to open "My ALSA Device" (alsa); Failed to open ALSA device "default": No such file or directory
+2026-02-11T22:47:25 exception: Failed to open "My ALSA Device" (alsa); Failed to open ALSA device "default": No such file or directory
+ALSA lib confmisc.c:855:(parse_card) [error.core] cannot find card '0'
+ALSA lib conf.c:5207:(_snd_config_evaluate) [error.core] function snd_func_card_inum returned error: No such file or directory
+ALSA lib confmisc.c:422:(snd_func_concat) [error.core] error evaluating strings
+ALSA lib conf.c:5207:(_snd_config_evaluate) [error.core] function snd_func_concat returned error: No such file or directory
+ALSA lib confmisc.c:1342:(snd_func_refer) [error.core] error evaluating name
+ALSA lib conf.c:5207:(_snd_config_evaluate) [error.core] function snd_func_refer returned error: No such file or directory
+ALSA lib conf.c:5730:(snd_config_expand) [error.core] Evaluate error: No such file or directory
+ALSA lib pcm.c:2722:(snd_pcm_open_noupdate) [error.pcm] Unknown PCM default
+2026-02-11T22:49:13 exception: Failed to open "My ALSA Device" (alsa); Failed to open ALSA device "default": No such file or directory
+2026-02-11T22:49:13 exception: Failed to open "My ALSA Device" (alsa); Failed to open ALSA device "default": No such file or directory
+ALSA lib confmisc.c:855:(parse_card) [error.core] cannot find card '0'
+ALSA lib conf.c:5207:(_snd_config_evaluate) [error.core] function snd_func_card_inum returned error: No such file or directory
+ALSA lib confmisc.c:422:(snd_func_concat) [error.core] error evaluating strings
+ALSA lib conf.c:5207:(_snd_config_evaluate) [error.core] function snd_func_concat returned error: No such file or directory
+ALSA lib confmisc.c:1342:(snd_func_refer) [error.core] error evaluating name
+ALSA lib conf.c:5207:(_snd_config_evaluate) [error.core] function snd_func_refer returned error: No such file or directory
+ALSA lib conf.c:5730:(snd_config_expand) [error.core] Evaluate error: No such file or directory
+ALSA lib pcm.c:2722:(snd_pcm_open_noupdate) [error.pcm] Unknown PCM default
+2026-02-11T22:49:15 exception: Failed to open "My ALSA Device" (alsa); Failed to open ALSA device "default": No such file or directory
+2026-02-11T22:49:15 exception: Failed to open "My ALSA Device" (alsa); Failed to open ALSA device "default": No such file or directory
+ALSA lib confmisc.c:855:(parse_card) [error.core] cannot find card '0'
+ALSA lib conf.c:5207:(_snd_config_evaluate) [error.core] function snd_func_card_inum returned error: No such file or directory
+ALSA lib confmisc.c:422:(snd_func_concat) [error.core] error evaluating strings
+ALSA lib conf.c:5207:(_snd_config_evaluate) [error.core] function snd_func_concat returned error: No such file or directory
+ALSA lib confmisc.c:1342:(snd_func_refer) [error.core] error evaluating name
+ALSA lib conf.c:5207:(_snd_config_evaluate) [error.core] function snd_func_refer returned error: No such file or directory
+ALSA lib conf.c:5730:(snd_config_expand) [error.core] Evaluate error: No such file or directory
+ALSA lib pcm.c:2722:(snd_pcm_open_noupdate) [error.pcm] Unknown PCM default
+2026-02-11T22:49:15 exception: Failed to open "My ALSA Device" (alsa); Failed to open ALSA device "default": No such file or directory
+2026-02-11T22:49:15 exception: Failed to open "My ALSA Device" (alsa); Failed to open ALSA device "default": No such file or directory
+2026-02-11T22:49:22 player: played "2000 Parachutes/101 Don't Panic.flac"
+2026-02-11T23:24:06 player: played "2000 Parachutes/102 Shiver.flac"
+2026-02-11T23:27:21 player: played "Mylo Xyloto [2011]/03 - Paradise.flac"
+2026-02-11T23:31:43 player: played "Mylo Xyloto [2011]/07 - Every Teardrop Is a Waterfall.flac"
+2026-02-11T23:36:12 player: played "2000 Parachutes/105 Yellow.flac"
+2026-02-12T00:15:38 player: played "2000 Parachutes/110 Everything's Not Lost.flac"

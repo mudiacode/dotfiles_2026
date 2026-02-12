@@ -1,0 +1,18 @@
+notify_on_cmd_finish invisible 10.00
+
+font_family      Jetbrains Mono Nerd Font
+bold_font        auto
+italic_font      auto
+bold_italic_font auto
+
+enable_audio_bell no
+
+background_opacity 0.85
+
+window_padding_width 20
+
+confirm_os_window_close 0
+
+cursor_trail 1
+
+cursor_trail_decay 0.1 0.4

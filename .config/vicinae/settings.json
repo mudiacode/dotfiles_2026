@@ -1,0 +1,34 @@
+{
+   "$schema": "https://vicinae.com/schemas/config.json",
+   "theme": {
+      "dark": {
+         "name": "matugen"
+      }
+   },
+   "close_on_focus_loss": false,
+   "keybinding": "emacs",
+   
+	"font": {
+		"normal": {
+			"family": "Jetbrains Mono Nerd Font",
+			"size": 10.5
+		}
+	},
+  	"launcher_window": {
+		"opacity": 0.9,
+		"blur": {
+			"enabled": true
+		},
+    		"dim_around": true,
+		"client_side_decorations": {
+			"enabled": true,
+			"rounding": 23,
+			"border_width": 5
+    }
+    },
+    "compact_mode": {
+			"enabled": true
+		}
+}
+
+

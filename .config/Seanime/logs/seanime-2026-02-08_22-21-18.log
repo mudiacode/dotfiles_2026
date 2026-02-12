@@ -1,0 +1,56 @@
+2026-02-08 22:21:18 |INF| app > Seanime 3.4.3-Kairei
+2026-02-08 22:21:18 |INF| app > OS: linux
+2026-02-08 22:21:18 |INF| app > Arch: amd64
+2026-02-08 22:21:18 |INF| app > Processor count: 8
+2026-02-08 22:21:18 |DBG| app > Initializing config
+2026-02-08 22:21:18 |INF| app > Data directory: /home/mudia/.config/Seanime
+2026-02-08 22:21:18 |INF| app > Working directory: /usr/bin
+2026-02-08 22:21:18 |INF| db > Database instantiated name=seanime.db
+2026-02-08 22:21:18 |DBG| db > Local files retrieved
+2026-02-08 22:21:18 |DBG| database > Starting cleanup operations
+2026-02-08 22:21:18 |DBG| database > Cleanup operations completed
+2026-02-08 22:21:18 |DBG| custom source > Manager created, loading extensions id=3cd1fe78-04f5-4819-ad95-c28321fbc2f8
+2026-02-08 22:21:18 |DBG| custom source > Manager created, loading extensions id=fe771141-d21d-44c7-a1a4-5926ab7a42e5
+2026-02-08 22:21:18 |INF| local platform > Database instantiated name=local.db
+2026-02-08 22:21:18 |DBG| custom source > Manager created, loading extensions id=72d501bf-d70e-4d7f-b9a0-3d1cffcdf79d
+2026-02-08 22:21:18 |WRN| app > Anilist client is not authenticated, using simulated platform
+2026-02-08 22:21:18 |DBG| app > Checking for version migrations
+2026-02-08 22:21:18 |INF| continuity > Initialized manager
+2026-02-08 22:21:18 |DBG| app > Refreshing modules
+2026-02-08 22:21:18 |DBG| manga downloader > Reading download directory
+2026-02-08 22:21:18 |TRC| ws > Sending message type=refreshed-manga-download-data
+2026-02-08 22:21:18 |WRN| app > Did not initialize media player module, no settings found
+2026-02-08 22:21:18 |TRC| videocore > Setting settings
+2026-02-08 22:21:18 |WRN| app > Did not initialize torrent client module, no settings found
+2026-02-08 22:21:18 |INF| app > Refreshed modules
+2026-02-08 22:21:18 |TRC| extensions > Loading external extensions
+2026-02-08 22:21:18 |TRC| extensions > Interrupting Goja VMs
+2026-02-08 22:21:18 |DBG| extensions > Killed Goja VMs count=0
+2026-02-08 22:21:18 |TRC| extensions > Unloading external extensions
+2026-02-08 22:21:18 |DBG| extensions > Unloaded external extensions count=0
+2026-02-08 22:21:18 |DBG| extensions > Loaded external extensions
+2026-02-08 22:21:18 |TRC| ws > Sending message type=extensions-reloaded
+2026-02-08 22:21:18 |DBG| app > Fetching Anilist data
+2026-02-08 22:21:18 |TRC| extensions > Checking for updates
+2026-02-08 22:21:18 |DBG| extensions > Retrieved update info haveUpdates=0
+2026-02-08 22:21:18 |INF| app > Authenticated to AniList
+2026-02-08 22:21:18 |INF| app > Fetched Anilist data
+2026-02-08 22:21:18 |TRC| simulated platform > Refreshing anime collection
+2026-02-08 22:21:18 |INF| mediastream > Module initialized
+2026-02-08 22:21:18 |DBG| extensions > Loaded built-in manga provider extension id=local-manga
+2026-02-08 22:21:18 |DBG| extensions > Loaded built-in extension id=local-manga
+2026-02-08 22:21:18 |TRC| ws > Sending message type=extensions-reloaded
+2026-02-08 22:21:18 |TRC| extensions > Loading external extensions
+2026-02-08 22:21:18 |TRC| extensions > Interrupting Goja VMs
+2026-02-08 22:21:18 |INF| torrentstream > Module is disabled
+2026-02-08 22:21:18 |DBG| extensions > Killed Goja VMs count=0
+2026-02-08 22:21:18 |DBG| torrentstream > Shutting down module
+2026-02-08 22:21:18 |TRC| extensions > Unloading external extensions
+2026-02-08 22:21:18 |DBG| extensions > Unloaded external extensions count=0
+2026-02-08 22:21:18 |DBG| extensions > Loaded external extensions
+2026-02-08 22:21:18 |TRC| ws > Sending message type=extensions-reloaded
+2026-02-08 22:21:18 |TRC| ws > Sending message type=refreshed-anilist-anime-collection
+2026-02-08 22:21:18 |TRC| ws > Sending message type=server-ready
+2026-02-08 22:21:18 |TRC| simulated platform > Refreshing manga collection
+2026-02-08 22:21:18 |INF| app > Serving embedded web interface
+2026-02-08 22:21:18 |INF| app > Web assets path: /home/mudia/.config/Seanime/assets

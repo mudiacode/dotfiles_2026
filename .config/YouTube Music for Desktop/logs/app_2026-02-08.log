@@ -1,0 +1,99 @@
+[services:mediaController][1]: Failed to initialize media provider:
+[services:update][2]: APPIMAGE env is not defined, current application is not an AppImage
+[services:update][1]: No Update available
+[App:ServiceCollection][1]: Error executing AfterInit
+[unhandledRejection]: Error: Failed to load image from path '/usr/lib/youtube-music-for-desktop/app.asar/out/main/chunks/favicon-Dt6mytzk.ico'
+[object Promise]
+[services:customcss][1]: Failed to compile SCSS: expected ":".
+    ╷
+290 │         #mini-guide-background.ytmusic-app-layout {
+    │                               ^
+    ╵
+  /home/mudia/Downloads/Better Lyrics Port.css 290:31  root stylesheet
+[unhandledRejection]: Top-level selectors may not contain the parent selector "&".
+   ╷
+15 │ ┌ html,
+16 │ │ body,
+17 │ │ & {
+   │ └──^
+   ╵
+  - 15:1  root stylesheet
+[object Promise]
+[services:discord][1]: error while connecting to discord
+[services:discord][1]: error while connecting to discord
+[services:discord][1]: error while connecting to discord
+[services:discord][1]: error while connecting to discord
+[services:discord][1]: error while connecting to discord
+[services:discord][1]: error while connecting to discord
+[services:discord][1]: error while connecting to discord
+[services:discord][1]: error while connecting to discord
+[services:discord][1]: error while connecting to discord
+[services:discord][1]: error while connecting to discord
+[services:discord][1]: error while connecting to discord
+[services:discord][1]: error while connecting to discord
+[services:discord][1]: error while connecting to discord
+[services:discord][1]: error while connecting to discord
+[services:discord][1]: error while connecting to discord
+[services:discord][1]: error while connecting to discord
+[services:discord][1]: error while connecting to discord
+[services:discord][1]: error while connecting to discord
+[services:discord][1]: error while connecting to discord
+[services:discord][1]: error while connecting to discord
+[services:discord][1]: error while connecting to discord
+[services:discord][1]: error while connecting to discord
+[services:discord][1]: error while connecting to discord
+[services:discord][1]: error while connecting to discord
+[services:discord][1]: error while connecting to discord
+[services:discord][1]: error while connecting to discord
+[services:discord][1]: error while connecting to discord
+[services:discord][1]: error while connecting to discord
+[services:discord][1]: error while connecting to discord
+[services:discord][1]: error while connecting to discord
+[services:discord][1]: error while connecting to discord
+[services:discord][1]: error while connecting to discord
+[services:discord][1]: error while connecting to discord
+[services:discord][1]: error while connecting to discord
+[services:discord][1]: error while connecting to discord
+[services:discord][1]: error while connecting to discord
+[services:discord][1]: error while connecting to discord
+[services:discord][1]: error while connecting to discord
+[services:discord][1]: error while connecting to discord
+[services:discord][1]: error while connecting to discord
+[services:discord][1]: error while connecting to discord
+[services:discord][1]: error while connecting to discord
+[services:discord][1]: error while connecting to discord
+[services:discord][1]: error while connecting to discord
+[services:discord][1]: error while connecting to discord
+[services:discord][1]: error while connecting to discord
+[services:discord][1]: error while connecting to discord
+[services:discord][1]: error while connecting to discord
+[services:discord][1]: error while connecting to discord
+[services:discord][1]: error while connecting to discord
+[services:discord][1]: error while connecting to discord
+[services:discord][1]: error while connecting to discord
+[services:discord][1]: error while connecting to discord
+[services:discord][1]: error while connecting to discord
+[services:discord][1]: error while connecting to discord
+[services:discord][1]: error while connecting to discord
+[services:discord][1]: error while connecting to discord
+[services:discord][1]: error while connecting to discord
+[services:discord][1]: error while connecting to discord
+[services:discord][1]: error while connecting to discord
+[services:discord][1]: error while connecting to discord
+[services:discord][1]: error while connecting to discord
+[services:discord][1]: error while connecting to discord
+[services:discord][1]: error while connecting to discord
+[services:discord][1]: error while connecting to discord
+[services:discord][1]: error while connecting to discord
+[services:discord][1]: error while connecting to discord
+[services:discord][1]: error while connecting to discord
+[services:discord][1]: error while connecting to discord
+[services:discord][1]: error while connecting to discord
+[services:discord][1]: error while connecting to discord
+[services:discord][1]: error while connecting to discord
+[services:discord][1]: error while connecting to discord
+[services:discord][1]: error while connecting to discord
+[services:discord][1]: error while connecting to discord
+[services:discord][1]: error while connecting to discord
+[services:discord][1]: error while connecting to discord
+[services:discord][1]: error while connecting to discord

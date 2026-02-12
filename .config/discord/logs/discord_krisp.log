@@ -1,0 +1,8 @@
+[2026-Feb-08 15:21:18.321 +00:00][ 2487: 2487][info ] Logging initialized
+[2026-Feb-08 15:21:18.321 +00:00][ 2487: 2487][info ] Initializing krisp SDK...
+[2026-Feb-08 15:21:18.321 +00:00][ 2487: 2487][info ] DoKrispInitialize
+[2026-Feb-08 15:21:18.600 +00:00][ 2487: 2487][info ] LoadDynamicKrisp
+[2026-Feb-08 15:21:18.600 +00:00][ 2487: 2487][info ] Did not find KRISP_DYLIB_PATH, skipping dynamic loading
+[2026-Feb-08 15:21:18.600 +00:00][ 2487: 2487][info ] Initializing Krisp SDK in PID 2487, addr 0x7f462b66cf90
+[2026-Feb-08 15:21:18.600 +00:00][ 2487: 2487][info ] Initialized Krisp SDK successfully
+[2026-Feb-08 15:21:18.600 +00:00][ 2487: 2487][info ] Krisp SDK initialized

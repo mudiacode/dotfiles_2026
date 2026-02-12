@@ -1,0 +1,4 @@
+2026/02/08-15:21:10.736 952 Creating DB /home/mudia/.config/discord/Local Storage/leveldb since it was missing.
+2026/02/08-15:21:10.751 952 Reusing MANIFEST /home/mudia/.config/discord/Local Storage/leveldb/MANIFEST-000001
+2026/02/08-15:24:48.625 96a Level-0 table #5: started
+2026/02/08-15:24:48.667 96a Level-0 table #5: 4382678 bytes OK

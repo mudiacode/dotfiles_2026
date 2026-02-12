@@ -1,0 +1,71 @@
+2026-02-08 22:21:14 |INF| app > Seanime 3.4.3-Kairei
+2026-02-08 22:21:14 |INF| app > OS: linux
+2026-02-08 22:21:14 |INF| app > Arch: amd64
+2026-02-08 22:21:14 |INF| app > Processor count: 8
+2026-02-08 22:21:14 |DBG| app > Initializing config
+2026-02-08 22:21:14 |INF| app > Data directory: /home/mudia/.config/Seanime
+2026-02-08 22:21:14 |INF| app > Working directory: /usr/bin
+2026-02-08 22:21:14 |INF| db > Database instantiated name=seanime.db
+2026-02-08 22:21:14 |DBG| database > Starting cleanup operations
+2026-02-08 22:21:14 |DBG| database > Cleanup operations completed
+2026-02-08 22:21:14 |DBG| custom source > Manager created, loading extensions id=0e8b8fac-8b0e-499a-9b88-4a125d632663
+2026-02-08 22:21:14 |DBG| custom source > Manager created, loading extensions id=cc2e7b78-b22f-4efa-9cdd-348e47cdc11f
+2026-02-08 22:21:14 |INF| local platform > Database instantiated name=local.db
+2026-02-08 22:21:14 |DBG| custom source > Manager created, loading extensions id=ffb72755-2a31-4588-8dc5-38c00d860907
+2026-02-08 22:21:14 |WRN| app > Anilist client is not authenticated, using simulated platform
+2026-02-08 22:21:14 |DBG| app > Checking for version migrations
+2026-02-08 22:21:14 |INF| continuity > Initialized manager
+2026-02-08 22:21:14 |DBG| manga downloader > Reading download directory
+2026-02-08 22:21:14 |DBG| app > Refreshing modules
+2026-02-08 22:21:14 |TRC| ws > Sending message type=refreshed-manga-download-data
+2026-02-08 22:21:14 |WRN| app > Did not initialize media player module, no settings found
+2026-02-08 22:21:14 |TRC| videocore > Setting settings
+2026-02-08 22:21:14 |WRN| app > Did not initialize torrent client module, no settings found
+2026-02-08 22:21:14 |INF| app > Refreshed modules
+2026-02-08 22:21:14 |TRC| extensions > Loading external extensions
+2026-02-08 22:21:14 |TRC| extensions > Interrupting Goja VMs
+2026-02-08 22:21:14 |DBG| extensions > Killed Goja VMs count=0
+2026-02-08 22:21:14 |TRC| extensions > Unloading external extensions
+2026-02-08 22:21:14 |DBG| extensions > Unloaded external extensions count=0
+2026-02-08 22:21:14 |DBG| extensions > Loaded external extensions
+2026-02-08 22:21:14 |TRC| ws > Sending message type=extensions-reloaded
+2026-02-08 22:21:14 |DBG| app > Fetching Anilist data
+2026-02-08 22:21:14 |TRC| extensions > Checking for updates
+2026-02-08 22:21:14 |DBG| extensions > Retrieved update info haveUpdates=0
+2026-02-08 22:21:14 |INF| app > Authenticated to AniList
+2026-02-08 22:21:14 |INF| app > Fetched Anilist data
+2026-02-08 22:21:14 |TRC| simulated platform > Refreshing anime collection
+2026-02-08 22:21:14 |DBG| extensions > Loaded built-in manga provider extension id=local-manga
+2026-02-08 22:21:14 |TRC| local manager > Saving simulated anime collection to database
+2026-02-08 22:21:14 |DBG| extensions > Loaded built-in extension id=local-manga
+2026-02-08 22:21:14 |TRC| ws > Sending message type=extensions-reloaded
+2026-02-08 22:21:14 |TRC| extensions > Loading external extensions
+2026-02-08 22:21:14 |TRC| extensions > Interrupting Goja VMs
+2026-02-08 22:21:14 |DBG| extensions > Killed Goja VMs count=0
+2026-02-08 22:21:14 |TRC| extensions > Unloading external extensions
+2026-02-08 22:21:14 |DBG| extensions > Unloaded external extensions count=0
+2026-02-08 22:21:14 |DBG| extensions > Loaded external extensions
+2026-02-08 22:21:14 |TRC| ws > Sending message type=extensions-reloaded
+2026-02-08 22:21:14 |TRC| ws > Sending message type=check-for-announcements
+2026-02-08 22:21:14 |DBG| db > Media streaming settings saved
+2026-02-08 22:21:14 |INF| mediastream > Module initialized
+2026-02-08 22:21:14 |DBG| db > Torrent streaming settings saved
+2026-02-08 22:21:14 |INF| torrentstream > Module is disabled
+2026-02-08 22:21:14 |DBG| torrentstream > Shutting down module
+2026-02-08 22:21:14 |DBG| db > Debrid settings saved
+2026-02-08 22:21:14 |INF| app > Serving embedded web interface
+2026-02-08 22:21:14 |INF| app > Web assets path: /home/mudia/.config/Seanime/assets
+2026-02-08 22:21:14 |INF| app > Manga downloads path: /home/mudia/.config/Seanime/manga
+2026-02-08 22:21:14 |INF| app > Offline assets path: /home/mudia/.config/Seanime/offline/assets
+2026-02-08 22:21:14 |INF| app > Server Address: 127.0.0.1:43211
+2026-02-08 22:21:14 |TRC| ws > Sending message type=refreshed-anilist-anime-collection
+2026-02-08 22:21:14 |TRC| ws > Sending message type=server-ready
+2026-02-08 22:21:14 |TRC| simulated platform > Refreshing manga collection
+2026-02-08 22:21:14 |TRC| local manager > Saving simulated manga collection to database
+2026-02-08 22:21:14 |TRC| ws > Sending message type=refreshed-anilist-manga-collection
+2026-02-08 22:21:14 |INF| app > Seanime started at http://127.0.0.1:43211
+2026-02-08 22:31:14 |TRC| ws > Sending message type=check-for-announcements
+2026-02-08 22:41:14 |TRC| ws > Sending message type=check-for-announcements
+2026-02-08 22:51:14 |TRC| ws > Sending message type=check-for-announcements
+2026-02-08 23:01:14 |TRC| ws > Sending message type=check-for-announcements
+2026-02-08 23:11:14 |TRC| ws > Sending message type=check-for-announcements
